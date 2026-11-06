@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/depinfo/Documents/Projets/Glimmy/build",
+  "command": "/usr/bin/g++ -g -std=gnu++20 -Wall -Wextra -g -fsanitize=address,undefined -o CMakeFiles/glimmy.dir/src/main.cpp.o -c /home/depinfo/Documents/Projets/Glimmy/src/main.cpp",
+  "file": "/home/depinfo/Documents/Projets/Glimmy/src/main.cpp",
+  "output": "/home/depinfo/Documents/Projets/Glimmy/build/CMakeFiles/glimmy.dir/src/main.cpp.o"
+}
+]

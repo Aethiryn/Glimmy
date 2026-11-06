@@ -12,7 +12,7 @@ struct Token {
 
     std::string value;
 
-    int line;
+    int row;
     int column;
 };
 

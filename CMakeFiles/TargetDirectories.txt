@@ -1,0 +1,3 @@
+/home/depinfo/Documents/Projets/Glimmy/build/CMakeFiles/glimmy.dir
+/home/depinfo/Documents/Projets/Glimmy/build/CMakeFiles/edit_cache.dir
+/home/depinfo/Documents/Projets/Glimmy/build/CMakeFiles/rebuild_cache.dir

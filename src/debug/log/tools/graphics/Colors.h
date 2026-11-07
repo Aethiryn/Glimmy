@@ -16,7 +16,7 @@ struct Palette {
 
     static Palette on() {
         // bonsoir je suis une des rares utilisations d'ia :D
-        return {"\033[31m", "\033[91m", "\033[32m", "\033[33m", "\033[36m",
+        return {"\033[38;5;196m", "\033[38;5;203m", "\033[32m", "\033[33m", "\033[36m",
                 "\033[35m", "\033[90m", "\033[1m",  "\033[0m"};
     }
     static Palette off() { return { }; } 

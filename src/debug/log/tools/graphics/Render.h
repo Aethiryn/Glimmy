@@ -6,9 +6,9 @@
 using Vars = std::map<std::string, std::string>;
 
 inline Vars paletteVars(const Palette& palette) {
-    return {{"Red", palette.Red}, {"BrightRed", palette.BrightRed}, {"Green", palette.Green},
-            {"Yellow", palette.Yellow}, {"Cyan", palette.Cyan}, {"Magenta", palette.Magenta},
-            {"Gray", palette.Gray}, {"Bold", palette.Bold}, {"Reset", palette.Reset}};
+    return {{"red", palette.Red}, {"bright_red", palette.BrightRed}, {"green", palette.Green},
+            {"yellow", palette.Yellow}, {"cyan", palette.Cyan}, {"magenta", palette.Magenta},
+            {"gray", palette.Gray}, {"bold", palette.Bold}, {"reset", palette.Reset}};
 }
 
 

@@ -5,7 +5,11 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
-add_executable(glimmy src/main.cpp)
+add_executable(glimmy
+    src/main.cpp
+    src/debug/log/Log.cpp
+    src/debug/log/logTypes/errors/Report.cpp
+)
 
 if(MSVC)
     target_compile_options(glimmy PRIVATE /W4)

@@ -17,4 +17,6 @@ struct Token {
 };
 
 
-const char* typeName(TokenType tokenType);
+const char* tokenTypeName(TokenType tokenType);
+bool isKeyword(const std::string& word);
+std::string describe(const Token& token);

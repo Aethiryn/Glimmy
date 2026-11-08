@@ -1,8 +1,8 @@
-// Source unique des mots-clés : l'enum et la table sont générés depuis ce fichier.
-// Pour ajouter un mot-clé : une seule ligne ici.
+// Source unique des mots clés: l'enum et la table sont générés depuis ce fichier.
+// Pour ajouter un mot clé: une seule ligne ici.
 // GLM_KEYWORD(NomEnum, "orthographe", Reserved | Contextual | Extension)
 
-// --- Reserved
+// Reserved
 GLM_KEYWORD(Abstract, "abstract", Reserved)
 GLM_KEYWORD(Assert, "assert", Reserved)
 GLM_KEYWORD(Boolean, "boolean", Reserved)
@@ -55,7 +55,7 @@ GLM_KEYWORD(Volatile, "volatile", Reserved)
 GLM_KEYWORD(While, "while", Reserved)
 GLM_KEYWORD(Underscore, "_", Reserved)
 
-// --- Contextual
+// Contextual
 GLM_KEYWORD(Exports, "exports", Contextual)
 GLM_KEYWORD(Module, "module", Contextual)
 GLM_KEYWORD(NonSealed, "non-sealed", Contextual)
@@ -74,7 +74,7 @@ GLM_KEYWORD(With, "with", Contextual)
 GLM_KEYWORD(Yield, "yield", Contextual)
 GLM_KEYWORD(When, "when", Contextual)
 
-// --- Extension
+// Extension
 GLM_KEYWORD(Route, "route", Extension)
 GLM_KEYWORD(Middleware, "middleware", Extension)
 GLM_KEYWORD(Component, "component", Extension)

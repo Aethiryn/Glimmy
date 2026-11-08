@@ -10,8 +10,8 @@ enum class Keyword {
 };
 
 enum class KeywordKind {
-    Reserved,    // jamais utilisable comme identifiant
-    Contextual,  // mot-clé seulement dans certains contextes (var, record, when...)
+    Reserved,    // jamais utilisable
+    Contextual,  // mot clé seulement dans certains contextes (var, record, when...)
     Extension    // ajouté par le langage web (route, view, component...), contextuel aussi
 };
 
@@ -24,9 +24,8 @@ struct KeywordInfo {
 const KeywordInfo* findKeyword(std::string_view spelling) noexcept;
 std::string_view keywordSpelling(Keyword keyword) noexcept;
 
-// Vrai uniquement pour KeywordKind::Reserved.
+
 bool isReservedKeyword(std::string_view spelling) noexcept;
-// Vrai pour Contextual et Extension : ces mots restent des identifiants valides.
 bool isContextualKeyword(std::string_view spelling) noexcept;
 
 }  // namespace glimmy

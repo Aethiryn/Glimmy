@@ -14,7 +14,7 @@ constexpr KeywordInfo KEYWORD_TABLE[] = {
 #undef GLM_KEYWORD
 };
 
-// L'ordre de la table suit celui de l'enum : l'index d'un mot-clé est sa valeur.
+
 constexpr std::size_t KEYWORD_COUNT = sizeof(KEYWORD_TABLE) / sizeof(KEYWORD_TABLE[0]);
 
 using KeywordIndex = std::unordered_map<std::string_view, const KeywordInfo*>;

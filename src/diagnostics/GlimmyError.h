@@ -18,8 +18,7 @@ class GlimmyError : public std::runtime_error {
             ) { }
 
         const Diagnostic& diagnostic() const { return _diag; }
-
-        // Permet à l'appelant (Compiler) de compléter file et sourceLine
+        
         Diagnostic& diagnostic() { return _diag; }
 };
 

@@ -1,0 +1,20 @@
+{
+    "name": "glimmy-def",
+    "displayName": "Glimmy Keywords Definition",
+    "publisher": "local",
+    "version": "0.0.1",
+    "engines": { "vscode": "^1.80.0" },
+    "contributes": {
+        "languages": [{
+            "id": "glmdef",
+            "aliases": ["Glimmy Definitions"],
+            "extensions": [".glmdef"],
+            "configuration": "./language-configuration.json"
+        }],
+        "grammars": [{
+            "language": "glmdef",
+            "scopeName": "source.glmdef",
+            "path": "./glmdef.tmLanguage.json"
+        }]
+    }
+}

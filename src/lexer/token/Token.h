@@ -2,8 +2,21 @@
 #include <string>
 
 
+namespace glimmy {
+
 enum class TokenType {
-    Number, Text, Identifier, Keyword, Symbol, End
+    Identifier,
+    Keyword,
+    IntegerLiteral,
+    FloatingLiteral,
+    CharacterLiteral,
+    StringLiteral,
+    TextBlock,
+    BooleanLiteral,
+    NullLiteral,
+    Operator,
+    Separator,
+    End
 };
 
 
@@ -18,5 +31,6 @@ struct Token {
 
 
 const char* tokenTypeName(TokenType tokenType);
-bool isKeyword(const std::string& word);
 std::string describe(const Token& token);
+
+}  // namespace glimmy

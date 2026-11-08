@@ -1,5 +1,4 @@
 #include <algorithm>
-#include <iostream>
 #include <bit>
 
 #include "Report.h"
@@ -65,8 +64,6 @@ std::string colorizeBanner(const std::string& art, const Palette& palette) {
                 out.append(art, i, len); i += len;
                 continue;
             }
-
-            std::cerr << std::hex << mask << ' ' << std::popcount(mask) << '\n';
 
             style(std::popcount(mask) >= 4 ? palette.Red : palette.BrightRed);
         } else {

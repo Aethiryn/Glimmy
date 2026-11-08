@@ -16,6 +16,4 @@ class GlimmyError : public std::runtime_error {
             ) { }
 
         const Diagnostic& diagnostic() const { return _diag; }
-        Diagnostic& diagnostic() { return _diag; }
-
 };

@@ -1,8 +1,8 @@
-#include "./debug/log/logTypes/errors/errorTypes/LexerError.h"
-#include "./debug/log/Log.h"
+#include "diagnostics/errors/LexerError.h"
+#include "reporting/Log.h"
 
 int main() {
-    error(LexerError({
+    glimmy::error(glimmy::LexerError({
         .title      = "Unterminated string",
         .message    = "missing closing quote",
         .hint       = "Add a closing \" at the end of the string",

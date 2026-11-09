@@ -1,8 +1,8 @@
 {
-  "comments": { "lineComment": "//" },
-  "brackets": [["(", ")"]],
-  "autoClosingPairs": [
-    { "open": "(", "close": ")" },
-    { "open": "\"", "close": "\"", "notIn": ["string"] }
-  ]
+    "comments": { "lineComment": "//" },
+    "brackets": [["(", ")"]],
+    "autoClosingPairs": [
+        { "open": "(", "close": ")" },
+        { "open": "\"", "close": "\"", "notIn": ["string"] }
+    ]
 }

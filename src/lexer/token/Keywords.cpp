@@ -10,7 +10,7 @@ namespace {
 constexpr KeywordInfo KEYWORD_TABLE[] = {
 #define GLM_KEYWORD(name, spelling, kind) \
     {spelling, Keyword::name, KeywordKind::kind},
-#include "lexer/token/Keywords.def"
+#include "lexer/token/Keywords.glmdef"
 #undef GLM_KEYWORD
 };
 

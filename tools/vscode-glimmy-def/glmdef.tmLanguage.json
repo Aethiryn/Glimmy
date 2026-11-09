@@ -1,18 +1,18 @@
 {
-  "name": "Glimmy Keywords Definition",
-  "scopeName": "source.glmdef",
-  "patterns": [
-    { "name": "comment.line.double-slash.glmdef", "match": "//.*$" },
-    { "name": "entity.name.function.macro.glmdef", "match": "\\bGLM_[A-Z_]+\\b" },
-    { "name": "string.quoted.double.glmdef", "match": "\"[^\"\\n]*\"" },
-    { "name": "keyword.control.reserved.glmdef", "match": "\\bReserved\\b" },
-    { "name": "storage.type.contextual.glmdef", "match": "\\bContextual\\b" },
-    { "name": "constant.language.extension.glmdef", "match": "\\bExtension\\b" },
-    { "match": "(\\()\\s*([A-Z][A-Za-z0-9]*)",
-      "captures": {
-        "1": { "name": "punctuation.definition.glmdef" },
-        "2": { "name": "entity.name.type.glmdef" }
-      } },
-    { "name": "punctuation.separator.glmdef", "match": "[(),|]" }
-  ]
+    "name": "Glimmy Keywords Definition",
+    "scopeName": "source.glmdef",
+    "patterns": [
+        { "name": "comment.line.double-slash.glmdef", "match": "//.*$" },
+        { "name": "entity.name.function.macro.glmdef", "match": "\\bGLM_[A-Z_]+\\b" },
+        { "name": "string.quoted.double.glmdef", "match": "\"[^\"\\n]*\"" },
+        { "name": "keyword.control.reserved.glmdef", "match": "\\bReserved\\b" },
+        { "name": "storage.type.contextual.glmdef", "match": "\\bContextual\\b" },
+        { "name": "constant.language.extension.glmdef", "match": "\\bExtension\\b" },
+        { "match": "(\\()\\s*([A-Z][A-Za-z0-9]*)",
+        "captures": {
+            "1": { "name": "punctuation.definition.glmdef" },
+            "2": { "name": "entity.name.type.glmdef" }
+        } },
+        { "name": "punctuation.separator.glmdef", "match": "[(),|]" }
+    ]
 }

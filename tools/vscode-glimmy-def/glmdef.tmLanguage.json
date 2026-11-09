@@ -1,18 +1,70 @@
 {
-    "name": "Glimmy Keywords Definition",
+    "name": "Glimmy Definitions",
     "scopeName": "source.glmdef",
     "patterns": [
-        { "name": "comment.line.double-slash.glmdef", "match": "//.*$" },
-        { "name": "entity.name.function.macro.glmdef", "match": "\\bGLM_[A-Z_]+\\b" },
-        { "name": "string.quoted.double.glmdef", "match": "\"[^\"\\n]*\"" },
-        { "name": "keyword.control.reserved.glmdef", "match": "\\bReserved\\b" },
-        { "name": "storage.type.contextual.glmdef", "match": "\\bContextual\\b" },
-        { "name": "constant.language.extension.glmdef", "match": "\\bExtension\\b" },
-        { "match": "(\\()\\s*([A-Z][A-Za-z0-9]*)",
-        "captures": {
-            "1": { "name": "punctuation.definition.glmdef" },
-            "2": { "name": "entity.name.type.glmdef" }
-        } },
-        { "name": "punctuation.separator.glmdef", "match": "[(),|]" }
-    ]
+        { "include": "#comments" },
+        { "include": "#keyword-macro" },
+        { "include": "#symbol-macro" },
+        { "include": "#other-macro" }
+    ],
+    "repository": {
+        "comments": {
+            "name": "comment.line.double-slash.glmdef",
+            "match": "//.*$"
+        },
+        "strings": {
+            "name": "string.quoted.double.glmdef",
+            "match": "\"[^\"\\n]*\""
+        },
+        "commas": {
+            "name": "punctuation.separator.glmdef",
+            "match": "[,|]"
+        },
+        "keyword-macro": {
+            "begin": "\\b(GLM_KEYWORD)\\s*(\\()\\s*([A-Z][A-Za-z0-9]*)",
+            "end": "\\)",
+            "beginCaptures": {
+                "1": { "name": "entity.name.function.macro.glmdef" },
+                "2": { "name": "punctuation.definition.glmdef" },
+                "3": { "name": "entity.name.type.glmdef" }
+            },
+            "endCaptures": { "0": { "name": "punctuation.definition.glmdef" } },
+            "patterns": [
+                { "include": "#strings" },
+                { "name": "keyword.control.reserved.glmdef", "match": "\\bReserved\\b" },
+                { "name": "storage.type.contextual.glmdef", "match": "\\bContextual\\b" },
+                { "name": "constant.language.extension.glmdef", "match": "\\bExtension\\b" },
+                { "include": "#commas" }
+            ]
+        },
+        "symbol-macro": {
+            "begin": "\\b(GLM_SYMBOL)\\s*(\\()\\s*([A-Z][A-Za-z0-9]*)",
+            "end": "\\)",
+            "beginCaptures": {
+                "1": { "name": "entity.name.function.macro.glmdef" },
+                "2": { "name": "punctuation.definition.glmdef" },
+                "3": { "name": "entity.name.type.glmdef" }
+            },
+            "endCaptures": { "0": { "name": "punctuation.definition.glmdef" } },
+            "patterns": [
+                { "include": "#strings" },
+                { "name": "support.type.separator.glmdef", "match": "\\bSeparator\\b" },
+                { "name": "keyword.operator.category.glmdef", "match": "\\bOperator\\b" },
+                { "include": "#commas" }
+            ]
+        },
+        "other-macro": {
+            "begin": "\\b(GLM_[A-Z_]+)\\s*(\\()",
+            "end": "\\)",
+            "beginCaptures": {
+                "1": { "name": "entity.name.function.macro.glmdef" },
+                "2": { "name": "punctuation.definition.glmdef" }
+            },
+            "endCaptures": { "0": { "name": "punctuation.definition.glmdef" } },
+            "patterns": [
+                { "include": "#strings" },
+                { "include": "#commas" }
+            ]
+        }
+    }
 }

@@ -5,7 +5,7 @@ namespace glimmy {
 
 enum class Keyword {
 #define GLM_KEYWORD(name, spelling, kind) name,
-#include "lexer/token/Keywords.glmdef"
+#include "lexer/token/macros/Keywords.glmdef"
 #undef GLM_KEYWORD
 };
 

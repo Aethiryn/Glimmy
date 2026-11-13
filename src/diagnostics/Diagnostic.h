@@ -12,13 +12,13 @@ struct Frame {
 };
 
 struct Diagnostic {
-    std::string title;
-    std::string message;
-    std::string hint;
-    std::string file;
-    std::string sourceLine;
+    std::string title{};
+    std::string message{};
+    std::string hint{};
+    std::string file{};
+    std::string sourceLine{};
 
-    std::vector<Frame> trace;
+    std::vector<Frame> trace{};
 
     int row = 1, column = 1, length = 1;
 };

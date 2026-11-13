@@ -23,8 +23,8 @@ const char* tokenTypeName(TokenType tokenType) {
 }
 
 std::string describe(const Token& token) {
-    return std::to_string(token.row) + ":" + std::to_string(token.column) + "  " +
-           tokenTypeName(token.type) + "  '" + token.value + "'";
+    return std::to_string(token.position.row) + ":" + std::to_string(token.position.column) + "  " +
+           tokenTypeName(token.type) + "  '" + std::string(token.lexeme) + "'";
 }
 
 }  // namespace glimmy

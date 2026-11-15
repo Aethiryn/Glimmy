@@ -25,11 +25,13 @@ enum class TokenType {
     End
 };
 
+using TokenDetail = std::variant<std::monostate, Keyword, Symbol>;
+
 struct Token {
     TokenType type;
     std::string_view lexeme;
     Position position;
-    std::variant<std::monostate, Keyword, Symbol> detail = std::monostate{};
+    TokenDetail detail = std::monostate{};
 };
 
 const char* tokenTypeName(TokenType tokenType);

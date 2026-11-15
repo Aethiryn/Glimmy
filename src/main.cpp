@@ -1,8 +1,8 @@
-#include "lexer/LexerErrors.h"
-#include "reporting/Log.h"
+#include "compiler/Driver.h"
 
-int main() {
-  glimmy::error(glimmy::unexpectedCharacter("!", {1, 1}));
+int main(int argc, char** argv) {
+    glimmy::Driver driver;
+    driver.run(argc, argv);
 
-  return 1;
+    return 0;
 }

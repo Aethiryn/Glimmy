@@ -29,6 +29,7 @@ class Cursor {
         [[nodiscard]] int column() const noexcept;
 
         [[nodiscard]] std::string_view sliceFrom(const Position& from) const noexcept;
+        [[nodiscard]] std::string_view remaining() const noexcept;
 };
 
 }  // namespace glimmy

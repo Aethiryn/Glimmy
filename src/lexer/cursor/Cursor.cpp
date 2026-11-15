@@ -42,4 +42,8 @@ std::string_view Cursor::sliceFrom(const Position& from) const noexcept {
     return this->_source.substr(from.offset, this->_position.offset - from.offset);
 }
 
+std::string_view Cursor::remaining() const noexcept {
+    return _source.substr(_position.offset);
+}
+
 }  // namespace glimmy

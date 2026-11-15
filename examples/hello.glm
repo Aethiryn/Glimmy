@@ -1,0 +1,10 @@
+class User {
+    String name = "Camille";
+    int age = 18;
+    float ratio = 1.5;
+    boolean active = true;
+
+    boolean isAdult() {
+        return age >= 18 && active;
+    }
+}
